@@ -8,12 +8,13 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
-* 2.9 (pr1)
-    * [Afterburner](http://FasterXML.github.com/jackson-modules-base/javadoc/afterburner/2.9.pr1/)
-    * [Guice](http://FasterXML.github.com/jackson-modules-base/javadoc/guice/2.9.pr1/)
-    * [Mr Bean](http://FasterXML.github.com/jackson-modules-base/javadoc/mrbean/2.9.pr1/)
-    * [OSGi](http://FasterXML.github.com/jackson-modules-base/javadoc/osgi/2.9.pr1/)
-    * [Paranamer](http://FasterXML.github.com/jackson-modules-base/javadoc/paranamer/2.9.pr1/)
+* 2.9
+    * [Afterburner](http://FasterXML.github.com/jackson-modules-base/javadoc/afterburner/2.9/)
+    * [Guice](http://FasterXML.github.com/jackson-modules-base/javadoc/guice/2.9/)
+    * [JAXB Annotations](http://FasterXML.github.com/jackson-modules-base/javadoc/jaxb/2.9/)
+    * [Mr Bean](http://FasterXML.github.com/jackson-modules-base/javadoc/mrbean/2.9/)
+    * [OSGi](http://FasterXML.github.com/jackson-modules-base/javadoc/osgi/2.9/)
+    * [Paranamer](http://FasterXML.github.com/jackson-modules-base/javadoc/paranamer/2.9/)
 * 2.8
     * [Afterburner](http://FasterXML.github.com/jackson-modules-base/javadoc/afterburner/2.8/)
     * Guice (not published)
@@ -35,8 +36,9 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 * Artifact ids:
     * `jackson-module-afterburner`
     * `jackson-module-guice`
+    * `jackson-module-jaxb-annotations`
     * `jackson-module-mrbean`
     * `jackson-module-osgi`
     * `jackson-module-paranamer`
 
-New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
+New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/index.html), from which they are automatically copied (with an hour of delay) to the [Central Maven repository](http://repo1.maven.org/).
