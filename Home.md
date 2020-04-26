@@ -8,6 +8,13 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.11
+    * [Afterburner](http://FasterXML.github.com/jackson-modules-base/javadoc/afterburner/2.11/)
+    * [Guice](http://FasterXML.github.com/jackson-modules-base/javadoc/guice/2.11/)
+    * [JAXB Annotations](http://FasterXML.github.com/jackson-modules-base/javadoc/jaxb/2.11/)
+    * [Mr Bean](http://FasterXML.github.com/jackson-modules-base/javadoc/mrbean/2.11/)
+    * [OSGi](http://FasterXML.github.com/jackson-modules-base/javadoc/osgi/2.11/)
+    * [Paranamer](http://FasterXML.github.com/jackson-modules-base/javadoc/paranamer/2.11/)
 * 2.10
     * [Afterburner](http://FasterXML.github.com/jackson-modules-base/javadoc/afterburner/2.10/)
     * [Guice](http://FasterXML.github.com/jackson-modules-base/javadoc/guice/2.10/)
@@ -28,12 +35,8 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
     * [Mr Bean](http://FasterXML.github.com/jackson-modules-base/javadoc/mrbean/2.8/)
     * [OSGi](http://FasterXML.github.com/jackson-modules-base/javadoc/osgi/2.8/)
     * [Paranamer](http://FasterXML.github.com/jackson-modules-base/javadoc/paranamer/2.8/)
-* 2.7
-    * [Afterburner](http://FasterXML.github.com/jackson-module-afterburner/javadoc/2.7/)
-    * [Guice](http://FasterXML.github.com/jackson-module-guice/javadoc/2.7/)
-    * [Mr Bean](http://FasterXML.github.com/jackson-module-mrbean/javadoc/2.7/)
-    * [OSGi](http://FasterXML.github.com/jackson-module-osgi/javadoc/2.7/)
-    * [Paranamer](http://FasterXML.github.com/jackson-module-paranamer/javadoc/2.7/)
+* Older
+    * 2.7 [Afterburner](http://FasterXML.github.com/jackson-module-afterburner/javadoc/2.7/) | [Guice](http://FasterXML.github.com/jackson-module-guice/javadoc/2.7/) | [Mr Bean](http://FasterXML.github.com/jackson-module-mrbean/javadoc/2.7/) | [OSGi](http://FasterXML.github.com/jackson-module-osgi/javadoc/2.7/) | [Paranamer](http://FasterXML.github.com/jackson-module-paranamer/javadoc/2.7/)
 
 ## Artifacts
 
