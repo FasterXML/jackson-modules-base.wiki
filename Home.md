@@ -8,6 +8,13 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.12
+    * [Afterburner](http://FasterXML.github.com/jackson-modules-base/javadoc/afterburner/2.12/)
+    * [Guice](http://FasterXML.github.com/jackson-modules-base/javadoc/guice/2.12/)
+    * [JAXB Annotations](http://FasterXML.github.com/jackson-modules-base/javadoc/jaxb/2.12/)
+    * [Mr Bean](http://FasterXML.github.com/jackson-modules-base/javadoc/mrbean/2.12/)
+    * [OSGi](http://FasterXML.github.com/jackson-modules-base/javadoc/osgi/2.12/)
+    * [Paranamer](http://FasterXML.github.com/jackson-modules-base/javadoc/paranamer/2.12/)
 * 2.11
     * [Afterburner](http://FasterXML.github.com/jackson-modules-base/javadoc/afterburner/2.11/)
     * [Guice](http://FasterXML.github.com/jackson-modules-base/javadoc/guice/2.11/)
