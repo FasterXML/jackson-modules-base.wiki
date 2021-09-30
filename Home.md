@@ -10,7 +10,9 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 * 2.13
     * [Afterburner](http://FasterXML.github.io/jackson-modules-base/javadoc/afterburner/2.13/)
+    * [Blackbird](http://FasterXML.github.io/jackson-modules-base/javadoc/blackbird/2.13/)
     * [Guice](http://FasterXML.github.io/jackson-modules-base/javadoc/guice/2.13/)
+    * [Jakarta XML Bind Annotations](http://FasterXML.github.io/jackson-modules-base/javadoc/jakarta-xmlbind/2.13/)
     * [JAXB Annotations](http://FasterXML.github.io/jackson-modules-base/javadoc/jaxb/2.13/)
     * [Mr Bean](http://FasterXML.github.io/jackson-modules-base/javadoc/mrbean/2.13/)
     * [OSGi](http://FasterXML.github.io/jackson-modules-base/javadoc/osgi/2.13/)
@@ -29,13 +31,6 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
     * [Mr Bean](http://FasterXML.github.io/jackson-modules-base/javadoc/mrbean/2.11/)
     * [OSGi](http://FasterXML.github.io/jackson-modules-base/javadoc/osgi/2.11/)
     * [Paranamer](http://FasterXML.github.io/jackson-modules-base/javadoc/paranamer/2.11/)
-* 2.10
-    * [Afterburner](http://FasterXML.github.io/jackson-modules-base/javadoc/afterburner/2.10/)
-    * [Guice](http://FasterXML.github.io/jackson-modules-base/javadoc/guice/2.10/)
-    * [JAXB Annotations](http://FasterXML.github.io/jackson-modules-base/javadoc/jaxb/2.10/)
-    * [Mr Bean](http://FasterXML.github.io/jackson-modules-base/javadoc/mrbean/2.10/)
-    * [OSGi](http://FasterXML.github.io/jackson-modules-base/javadoc/osgi/2.10/)
-    * [Paranamer](http://FasterXML.github.io/jackson-modules-base/javadoc/paranamer/2.10/)
 * Older
     * 2.10 [Afterburner](http://FasterXML.github.com/jackson-module-afterburner/javadoc/2.10/) | [Guice](http://FasterXML.github.com/jackson-module-guice/javadoc/2.10/) | [Mr Bean](http://FasterXML.github.com/jackson-module-mrbean/javadoc/2.10/) | [OSGi](http://FasterXML.github.com/jackson-module-osgi/javadoc/2.10/) | [Paranamer](http://FasterXML.github.com/jackson-module-paranamer/javadoc/2.10/)
     * 2.9 [Afterburner](http://FasterXML.github.com/jackson-module-afterburner/javadoc/2.9/) | [Guice](http://FasterXML.github.com/jackson-module-guice/javadoc/2.9/) | [Mr Bean](http://FasterXML.github.com/jackson-module-mrbean/javadoc/2.9/) | [OSGi](http://FasterXML.github.com/jackson-module-osgi/javadoc/2.9/) | [Paranamer](http://FasterXML.github.com/jackson-module-paranamer/javadoc/2.9/)
