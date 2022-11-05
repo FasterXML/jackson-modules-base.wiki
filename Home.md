@@ -8,6 +8,16 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.14
+    * [Afterburner](http://FasterXML.github.io/jackson-modules-base/javadoc/afterburner/2.14/)
+    * [Blackbird](http://FasterXML.github.io/jackson-modules-base/javadoc/blackbird/2.14/)
+    * [Guice](http://FasterXML.github.io/jackson-modules-base/javadoc/guice/2.14/)
+    * [Jakarta XML Bind Annotations](http://FasterXML.github.io/jackson-modules-base/javadoc/jakarta-xmlbind/2.14/)
+    * [JAXB Annotations](http://FasterXML.github.io/jackson-modules-base/javadoc/jaxb/2.14/)
+    * [Mr Bean](http://FasterXML.github.io/jackson-modules-base/javadoc/mrbean/2.14/)
+    * [No Ctor Deserializer](http://FasterXML.github.io/jackson-modules-base/javadoc/no-ctor-deser/2.14/)
+    * [OSGi](http://FasterXML.github.io/jackson-modules-base/javadoc/osgi/2.14/)
+    * [Paranamer](http://FasterXML.github.io/jackson-modules-base/javadoc/paranamer/2.14/)
 * 2.13
     * [Afterburner](http://FasterXML.github.io/jackson-modules-base/javadoc/afterburner/2.13/)
     * [Blackbird](http://FasterXML.github.io/jackson-modules-base/javadoc/blackbird/2.13/)
@@ -43,9 +53,12 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 * Group id: com.fasterxml.jackson.module
 * Artifact ids:
     * `jackson-module-afterburner`
+    * `jackson-module-blackbird`
     * `jackson-module-guice`
+    * `jackson-module-jakarta-xmlbind-annotations`
     * `jackson-module-jaxb-annotations`
     * `jackson-module-mrbean`
+    * `jackson-module-no-ctor-deser`
     * `jackson-module-osgi`
     * `jackson-module-paranamer`
 
