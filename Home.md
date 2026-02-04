@@ -8,6 +8,17 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.x (latest)
+    * [Afterburner](https://www.javadoc.io/doc/com.fasterxml.jackson.module/jackson-module-afterburner/latest)
+    * [Blackbird](https://www.javadoc.io/doc/com.fasterxml.jackson.module/jackson-module-blackbird/latest)
+    * [Guice](http://FasterXML.github.io/jackson-modules-base/javadoc/guice/2.14/)
+    * [Jakarta XML Bind Annotations](http://FasterXML.github.io/jackson-modules-base/javadoc/jakarta-xmlbind/2.14/)
+    * [JAXB Annotations](http://FasterXML.github.io/jackson-modules-base/javadoc/jaxb/2.14/)
+    * [Mr Bean](http://FasterXML.github.io/jackson-modules-base/javadoc/mrbean/2.14/)
+    * [No Ctor Deserializer](http://FasterXML.github.io/jackson-modules-base/javadoc/no-ctor-deser/2.14/)
+    * [OSGi](http://FasterXML.github.io/jackson-modules-base/javadoc/osgi/2.14/)
+    * [Paranamer](http://FasterXML.github.io/jackson-modules-base/javadoc/paranamer/2.14/)
+
 * 2.14
     * [Afterburner](http://FasterXML.github.io/jackson-modules-base/javadoc/afterburner/2.14/)
     * [Blackbird](http://FasterXML.github.io/jackson-modules-base/javadoc/blackbird/2.14/)
